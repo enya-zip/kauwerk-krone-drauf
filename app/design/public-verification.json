@@ -1,0 +1,75 @@
+{
+  "testedAt": "2026-11-13T11:39:11.273Z",
+  "errors": [],
+  "missing": [],
+  "name": "QA-Krone-37103",
+  "state": {
+    "players": [
+      "local"
+    ],
+    "score": 750,
+    "hits": 5,
+    "lives": 0,
+    "perfects": 5,
+    "combo": 0,
+    "rush": 2,
+    "attempt": 8,
+    "last": {
+      "quality": "miss",
+      "points": 0,
+      "distance": 0.09460394546293782,
+      "crown": 0.29460394546293783,
+      "target": 0.2,
+      "activated": false,
+      "reason": "timeout",
+      "cleared": false,
+      "clearedLevel": null,
+      "stars": 0,
+      "bonus": 0,
+      "lifeBonus": 0
+    },
+    "level": 2,
+    "startLevel": 1,
+    "levelHits": 0,
+    "levelPerfects": 0,
+    "levelMisses": 3,
+    "completed": false
+  },
+  "training": true,
+  "twoRounds": true,
+  "pause": true,
+  "retry": true,
+  "crossSessionBoard": true,
+  "settings": [
+    [
+      "music",
+      "false"
+    ],
+    [
+      "sound",
+      "false"
+    ],
+    [
+      "motion",
+      "true"
+    ],
+    [
+      "haptics",
+      "true"
+    ],
+    [
+      "contrast",
+      "false"
+    ]
+  ],
+  "bounds": {
+    "w": 320,
+    "sw": 320,
+    "h": 568,
+    "sh": 568
+  },
+  "normalBoard": {
+    "season": "Krone drauf! · 2026",
+    "records": []
+  }
+}

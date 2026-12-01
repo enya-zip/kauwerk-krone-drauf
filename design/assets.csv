@@ -1,0 +1,8 @@
+id,role,type,description,size/ratio,style line ref,source
+hero,cover and menu,image,golden dental crown lab generated with built-in image tool,3:2,STYLE1,generate
+cover,link preview,image,composed hero with title,3:2,STYLE1,generate
+tooth,canvas gameplay sprite,vector,authored ceramic and gold tooth shapes,220x250,STYLE1,generate
+characters,level portraits,vector,authored smiling rockstar vampire astronaut,canvas,STYLE1,generate
+audio,music and feedback,audio,original 106 BPM hip-hop rock instrumental plus WebAudio feedback,30s loop,AUDIO2,Higgsfield sonilo_music a09179d3-11ce-4cab-82c1-4e22bd5b3dc6
+logo,brand header,image,official Kauwerk logo,svg,BRAND,reference_media[0]
+brandmark,brand symbol and app icon,image,official unmodified Kauwerk mint mark,svg,BRAND,https://www.kauwerk.ch/
